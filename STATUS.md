@@ -1,6 +1,6 @@
 # Website — context / status
 
-Last updated: 2026-09-24. Handoff notes for the Stenumedia marketing site.
+Last updated: 2026-12-11. Handoff notes for the Stenumedia marketing site.
 
 ## What this is
 
@@ -22,6 +22,8 @@ HTML/CSS/JS, no build step and no framework. Hosted on **GitHub Pages** at **ste
 - `assets/stenumedia-logo.png` — PNG copy of the logo.
 - `assets/title.png` and `assets/bg.png` — original "Aim for the Bushes" title and hero artwork.
 - `CNAME` — custom domain for GitHub Pages.
+- `privacy.html`, `terms.html`, `support.html` — the pages every game links to. The privacy policy has an Advertising section since 2026-12-11 (Draw A Thing shows rewarded ads through Google AdMob).
+- `app-ads.txt` — the authorised ad sellers, one line per ad network account (now AdMob `pub-9483148161350481`). Must stay at the site root; AdMob reads it from the developer website named on each store listing. A new ad network adds a line.
 
 ## Adding a project
 
